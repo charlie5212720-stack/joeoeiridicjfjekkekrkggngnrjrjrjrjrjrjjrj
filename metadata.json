@@ -1,0 +1,6 @@
+{
+  "name": "CourtGrid",
+  "description": "NBA draft scouting platform for the 2026-2027 college basketball season, featuring prospect profiles, combine measurables, NIL valuations, big boards, and mock drafts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
